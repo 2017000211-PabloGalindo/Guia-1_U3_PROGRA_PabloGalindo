@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Ejercicio_PabloGalindo/1.0.0": {
+        "runtime": {
+          "Ejercicio_PabloGalindo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ejercicio_PabloGalindo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

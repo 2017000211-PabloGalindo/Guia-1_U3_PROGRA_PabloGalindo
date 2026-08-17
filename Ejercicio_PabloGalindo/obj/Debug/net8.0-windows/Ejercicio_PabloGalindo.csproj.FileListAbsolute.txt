@@ -1,0 +1,16 @@
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\bin\Debug\net8.0-windows\Ejercicio_PabloGalindo.exe
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\bin\Debug\net8.0-windows\Ejercicio_PabloGalindo.deps.json
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\bin\Debug\net8.0-windows\Ejercicio_PabloGalindo.runtimeconfig.json
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\bin\Debug\net8.0-windows\Ejercicio_PabloGalindo.dll
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\bin\Debug\net8.0-windows\Ejercicio_PabloGalindo.pdb
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.Form1.resources
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.csproj.GenerateResource.cache
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.AssemblyInfoInputs.cache
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.AssemblyInfo.cs
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.csproj.CoreCompileInputs.cache
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.dll
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\refint\Ejercicio_PabloGalindo.dll
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.pdb
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\Ejercicio_PabloGalindo.genruntimeconfig.cache
+C:\Users\LABORATORIO\source\repos\Ejercicio_PabloGalindo\Ejercicio_PabloGalindo\obj\Debug\net8.0-windows\ref\Ejercicio_PabloGalindo.dll
